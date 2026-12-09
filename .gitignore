@@ -1,0 +1,57 @@
+__pycache__/
+*.pyc
+.env
+backend/scrapers/zd_profile/
+backend/scrapers/*.log
+backend/scrapers/*.json
+backend/scrapers/*.html
+backend/.pytest_cache/
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+
+# Python environments and cache
+venv/
+.venv/
+backend/venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+frontend/.env.local
+
+# Frontend dependencies and builds
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Browser profiles and logs
+backend/scrapers/zd_profile/
+backend/scrapers/*.log
+backend/scrapers/*.json
+backend/scrapers/*.html
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated caches
+backend/app/kb/.index_cache.json
+*.tsbuildinfo
+
+# Environment example files
+.env.example
+
+# Temporary patch scripts
+apply_aeroindex_chat_edit*.py
+
+# Unused root-level frontend copies
+/app/
+/components/
